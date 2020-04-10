@@ -14,3 +14,9 @@
 * Finding buildings, fields, forests, roads in satellite images
 * Searching a collection of images
 * Medical imaging identifying particular tissues and structures
+
+**Various Segmentation techniques**
+(Reference: [Various Image Segmentation Techniques: A Review](https://ijcsmc.com/docs/papers/May2014/V3I5201499a84.pdf)))
+
+![Segmentation Techniques](https://raw.githubusercontent.com/Dotmole/ar-video-calls/master/assets/img/segmentationTechniques.png)
+
